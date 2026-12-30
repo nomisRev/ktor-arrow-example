@@ -1,6 +1,6 @@
 [versions]
 arrow = "2.4.0"
-cohort = "2.9.13"
+cohort = "2.10.0"
 dev-tools = "0.0.3"
 hikari = "7.1.0"
 kjwt = "1.0.0"
